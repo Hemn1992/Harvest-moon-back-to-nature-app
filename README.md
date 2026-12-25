@@ -3,6 +3,7 @@
 Menu cheat berkategori (dropdown) untuk Harvest Moon BTN buatan Penyu (v1.3.1, arm64).
 157 cheat dari `cheats.txt` (format GameShark SLUS-011.15) -> 19 topik.
 
+
 ## 1. Build di GitHub (cukup dari HP)
 1. Buat repo baru, lalu Add file > Upload files: unggah SEMUA file di folder ini
    (cheats.txt, gen_cheats.py, modmenu.cpp, ModMenu.java, PATCH_SMALI.txt, build.yml, README.md).
